@@ -302,7 +302,7 @@ const Navbar = () => {
 
           {/* Right icons */}
           <div className="flex items-center gap-2.5">
-          <div className="relative" ref={searchRef}>
+          <div className="static md:relative" ref={searchRef}>
             <button
               onClick={() => setSearchOpen(!searchOpen)}
               className="relative group p-2.5 text-slate-700 hover:text-emerald-700 transition-all duration-300 rounded-full bg-white/25 hover:bg-white/50 backdrop-blur-md border border-white/35 hover:border-emerald-300/60 shadow-xs hover:shadow-[0_4px_16px_rgba(16,185,129,0.18)] hover:scale-105 active:scale-95"
@@ -313,7 +313,7 @@ const Navbar = () => {
             
             {/* Search Dropdown */}
             {searchOpen && (
-              <div className="absolute right-0 top-full mt-2 w-[calc(100vw-2rem)] max-w-[calc(100vw-2rem)] md:w-80 bg-white border border-gray-200 rounded-xl shadow-2xl z-[90] overflow-hidden">
+              <div className="absolute left-4 right-4 top-full mt-2 w-auto bg-white border border-gray-200 rounded-xl shadow-2xl z-[90] overflow-hidden md:left-auto md:right-full md:top-1/2 md:mt-0 md:mr-3 md:w-80 md:-translate-y-1/2">
                 <div className="p-4 border-b border-gray-100">
                   <div className="relative">
                     <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-400" />
